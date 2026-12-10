@@ -32,7 +32,7 @@
 		"sass": "^1.108.2",
 		"sass-loader": "^17.1.0",
 		"webpack": "^5.103.1",
-		"webpack-cli": "^7.3.1"
+		"webpack-cli": "^7.3.2"
 	},
 	"scripts": {
 		"build": "webpack --mode production",
